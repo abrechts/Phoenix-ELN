@@ -130,7 +130,7 @@ Public Class SketchArea
         End With
 
         'display sketch editor
-        Dim skInfo = cbDraw.DisplayDialog(currExp.RxnSketch)
+        Dim skInfo = cbDraw.DisplayDialog(currExp.RxnSketch, Window.GetWindow(Me))
 
         'save editor preferences to settings
         With My.Settings
