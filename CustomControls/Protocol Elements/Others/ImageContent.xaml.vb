@@ -254,6 +254,7 @@ Public Class ImageContent
 
         Dim fullImageDlg As New dlgFullImage
         With fullImageDlg
+            .Owner = Window.GetWindow(Me)
             .DataContext = Me.DataContext
             .ShowDialog()
         End With
