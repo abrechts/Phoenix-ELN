@@ -43,6 +43,10 @@ Class Application
 
         Dim crashDlg As New dlgCrashReport
         With crashDlg
+            'an owner window must already be displayed
+            If Me.MainWindow IsNot Nothing AndAlso Me.MainWindow.IsVisible Then
+                .Owner = Me.MainWindow
+            End If
             .txtErrLog.Text = errText
             .ShowDialog()
         End With

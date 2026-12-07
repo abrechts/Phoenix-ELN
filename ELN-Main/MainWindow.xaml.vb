@@ -1853,6 +1853,7 @@ Class MainWindow
             .LocalDBContext = DBContext
             .ServerDBContext = ServerDBContext
 
+            .Owner = Me
             Dim settings = CustomControls.My.MySettings.Default
             If settings.dlgSearchSize.Width > -1 Then
                 .WindowStartupLocation = WindowStartupLocation.Manual
@@ -1860,8 +1861,6 @@ Class MainWindow
                 .Top = settings.dlgSearchPosition.Y
                 .Width = settings.dlgSearchSize.Width
                 .Height = settings.dlgSearchSize.Height
-            Else
-                .Owner = Me
             End If
 
             .ShowDialog()
@@ -1888,6 +1887,7 @@ Class MainWindow
         }
 
         With tagSearchDlg
+            .Owner = Me
             Dim settings = CustomControls.My.MySettings.Default
             If settings.dlgTagSearchSize.Width > -1 Then
                 .WindowStartupLocation = WindowStartupLocation.Manual
@@ -1895,8 +1895,6 @@ Class MainWindow
                 .Top = settings.dlgTagSearchPosition.Y
                 .Width = settings.dlgTagSearchSize.Width
                 .Height = settings.dlgTagSearchSize.Height
-            Else
-                .Owner = Me
             End If
         End With
 
@@ -1913,6 +1911,7 @@ Class MainWindow
         }
 
         With materialSearchDlg
+            .Owner = Me
             Dim settings = CustomControls.My.MySettings.Default
             If settings.dlgMaterialSearchSize.Width > -1 Then
                 .WindowStartupLocation = WindowStartupLocation.Manual
@@ -1920,8 +1919,6 @@ Class MainWindow
                 .Top = settings.dlgMaterialSearchPosition.Y
                 .Width = settings.dlgMaterialSearchSize.Width
                 .Height = settings.dlgMaterialSearchSize.Height
-            Else
-                .Owner = Me
             End If
         End With
 
@@ -1938,6 +1935,7 @@ Class MainWindow
         }
 
         With searchDlg
+            .Owner = Me
             Dim settings = CustomControls.My.MySettings.Default
             If settings.dlgFullTextSize.Width > -1 Then
                 .WindowStartupLocation = WindowStartupLocation.Manual
@@ -1945,8 +1943,6 @@ Class MainWindow
                 .Top = settings.dlgFullTextPosition.Y
                 .Width = settings.dlgFullTextSize.Width
                 .Height = settings.dlgFullTextSize.Height
-            Else
-                .Owner = Me
             End If
         End With
 
@@ -1972,6 +1968,7 @@ Class MainWindow
 
         With connectionsDlg
 
+            .Owner = Me
             Dim settings = CustomControls.My.MySettings.Default
             If settings.dlgSequencesSize.Width > -1 Then
                 .WindowStartupLocation = WindowStartupLocation.Manual
@@ -1979,8 +1976,6 @@ Class MainWindow
                 .Top = settings.dlgSequencesPosition.Y
                 .Width = settings.dlgSequencesSize.Width
                 .Height = settings.dlgSequencesSize.Height
-            Else
-                .Owner = Me
             End If
 
             .ShowDialog()

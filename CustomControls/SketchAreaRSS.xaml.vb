@@ -103,7 +103,7 @@ Public Class SketchAreaRSS
             End With
 
             'CORE
-            Dim skInfo = cbDraw.DisplayDialog(rxnSketch, Nothing, False)
+            Dim skInfo = cbDraw.DisplayDialog(rxnSketch, Window.GetWindow(Me), False)
 
             'save editor preferences to settings
             With My.Settings

@@ -582,6 +582,7 @@ Public Class Protocol
         Dim middleX = screenPos.X + (expContent.ActualWidth - targetWindow.ActualWidth) / 2
         Dim middleY = screenPos.Y + (expContent.ActualHeight - targetWindow.ActualHeight) / 2
 
+        targetWindow.Owner = Window.GetWindow(Me)
         targetWindow.WindowStartupLocation = WindowStartupLocation.Manual
         Dim dpi = VisualTreeHelper.GetDpi(Me)
         targetWindow.Left = middleX / dpi.DpiScaleX
