@@ -1286,7 +1286,10 @@ Public Class Protocol
 
         For Each navProperty In navPropertyList
 
-            If navProperty.Name <> "Experiment" Then    'skip the upstream nav property
+            'skip the upstream nav property, as well as the full text search index entry, which SaveChanges
+            'maintains on its own and which has no GUID key
+
+            If navProperty.Name <> "Experiment" AndAlso navProperty.Name <> "tblSearchIndex" Then
 
                 Dim navTable = navProperty.GetValue(protocolEntry)
                 If navTable IsNot Nothing Then

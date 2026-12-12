@@ -441,6 +441,9 @@ Public Class Users
     Private Shared Function GetContentItem(localContext As ElnDbContext, protocolItem As tblProtocolItems, expEntry As tblExperiments) As Object
 
         For Each nav In localContext.Entry(protocolItem).Navigations
+
+            If nav.Metadata.Name = "tblSearchIndex" Then Continue For   'no content table, and has no GUID key
+
             nav.Load()
             If nav.CurrentValue IsNot Nothing AndAlso nav.CurrentValue IsNot expEntry Then
                 Return nav.CurrentValue
